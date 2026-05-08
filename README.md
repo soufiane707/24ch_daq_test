@@ -1,6 +1,6 @@
 # 24-Channel 24-Bit Vibration DAQ
 
-High-resolution data acquisition system built around STM32H7, designed for precision vibration sensing and scalable industrial applications.
+High-resolution data acquisition system built around STM32H7, designed for precision vibration sensing.
 
 ---
 
@@ -10,18 +10,40 @@ High-resolution data acquisition system built around STM32H7, designed for preci
 - **24-bit resolution**
 - **3 × ADS1278 ADCs**
 - **25.6 kSPS per channel**
-- **STM32H7 high-performance MCU**
+- **STM32H7 MCU**
 - **External SDRAM**
 - **USB 2.0 High-Speed (USB-C)**
 
 ---
 
-## Architecture
+## Repository Structure
 
-- Parallel multi-ADC front-end for deterministic sampling
-- Centralized STM32H7 for data aggregation and control
-- SDRAM for buffering high-throughput data streams
-- USB HS interface for fast data transfer
+This repository is organized into two main development approaches:
+
+- **non_rtos/** — bare-metal validation and peripheral testing  
+- **rtos/** — system integration using **FreeRTOS**
+
+Each approach contains modular test blocks used to validate the system step-by-step.
+
+---
+
+## Test Modules
+
+<p align="center">
+  <img src="./docs/parts.png" width="85%">
+</p>
+
+The project is divided into **five main validation parts**:
+
+- ADC acquisition  
+- I2C communication  
+- JTAG / debugging interface  
+- QSPI memory interface  
+- UART communication  
+- USB (DFU and high-speed data)  
+- SDRAM interface  
+
+Each module is implemented independently for controlled bring-up and verification.
 
 ---
 
@@ -49,18 +71,18 @@ High-resolution data acquisition system built around STM32H7, designed for preci
 
 ---
 
-## Key Design Notes
+## Design Notes
 
-- Synchronized sampling across all ADCs  
-- Clean analog/digital separation  
-- Controlled impedance routing for high-speed signals  
-- Dedicated power domains for noise-sensitive sections  
+- Synchronized multi-ADC sampling  
+- Dedicated analog and digital domains  
+- High-speed routing considerations (USB HS, SDRAM)  
+- Modular validation strategy  
 
 ---
 
 ## Status
 
-In development — hardware design and validation phase.
+Hardware design and firmware validation in progress.
 
 ---
 
