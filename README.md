@@ -30,7 +30,7 @@ Each approach contains modular test blocks used to validate the system step-by-s
 ## Test Modules
 
 <p align="center">
-  <img src="./docs/parts.png" width="85%">
+  <img src="./docs/front.png" width="85%">
 </p>
 
 The project is divided into **five main validation parts**:
@@ -50,7 +50,7 @@ Each module is implemented independently for controlled bring-up and verificatio
 ## Hardware
 
 <p align="center">
-  <img src="./docs/full2.png" width="85%">
+  <img src="./docs/front.png" width="85%">
 </p>
 
 ---
