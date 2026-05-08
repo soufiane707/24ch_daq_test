@@ -1,0 +1,16 @@
+ # Build folders
+Debug/
+Release/
+
+# Object and build files
+*.o
+*.elf
+*.map
+*.list
+
+# STM32CubeIDE
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
