@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/232af5bb-989d-4aa0-86c4-4b66deb418ac" width="900">
-</p>
+
+
+https://github.com/user-attachments/assets/5e5d82a6-cc06-4231-accf-3354a4f09d03
+
+
 
 # 24-Channel 24-Bit Vibration DAQ
 
