@@ -1,7 +1,7 @@
 
-
-https://github.com/user-attachments/assets/5e5d82a6-cc06-4231-accf-3354a4f09d03
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/232af5bb-989d-4aa0-86c4-4b66deb418ac" width="900">
+</p>
 
 
 # 24-Channel 24-Bit Vibration DAQ
@@ -24,10 +24,8 @@ High-resolution data acquisition system built around STM32H7, designed for preci
 
 ## Hardware
 
-<p align="center">
-  <b>Top Layer</b><br>
-  <img src="https://github.com/user-attachments/assets/232af5bb-989d-4aa0-86c4-4b66deb418ac" width="900">
-</p>
+<img width="1280" height="720" alt="avideo-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/ba28894c-45c5-4c4d-a719-8b4ec832c20e" />
+
 
 <p align="center">
   <b>Bottom Layer</b><br>
