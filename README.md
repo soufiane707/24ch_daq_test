@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/232af5bb-989d-4aa0-86c4-4b66deb418ac" width="900">
+</p>
+
 # 24-Channel 24-Bit Vibration DAQ
 
 High-resolution data acquisition system built around STM32H7, designed for precision vibration sensing.
@@ -16,67 +20,52 @@ High-resolution data acquisition system built around STM32H7, designed for preci
 
 ---
 
+## Hardware
+
+<p align="center">
+  <b>Top Layer</b><br>
+  <img src="https://github.com/user-attachments/assets/232af5bb-989d-4aa0-86c4-4b66deb418ac" width="900">
+</p>
+
+<p align="center">
+  <b>Bottom Layer</b><br>
+  <img src="https://github.com/user-attachments/assets/df8524f3-0ea1-486f-a8b2-297840daab64" width="900">
+</p>
+
+<p align="center">
+  <b>USB-C & Power Section</b><br>
+  <img src="https://github.com/user-attachments/assets/940397c8-ff71-4369-bed6-8be329689a9a" width="900">
+</p>
+
+---
+
 ## Repository Structure
 
-This repository is organized into two main development approaches:
-
-- **non_rtos/** — bare-metal validation and peripheral testing  
-- **rtos/** — system integration using **FreeRTOS**
-
-Each approach contains modular test blocks used to validate the system step-by-step.
+- **non_rtos/** — bare-metal validation  
+- **rtos/** — FreeRTOS-based integration  
 
 ---
 
 ## Test Modules
 
-<p align="center">
-  <img src="./docs/images/front.png" width="85%">
-</p>
-
-The project is divided into **five main validation parts**:
+The system is validated through modular bring-up blocks:
 
 - ADC acquisition  
 - I2C communication  
-- JTAG / debugging interface  
-- QSPI memory interface  
+- JTAG / debugging  
+- QSPI interface  
 - UART communication  
-- USB (DFU and high-speed data)  
+- USB (DFU + high-speed data)  
 - SDRAM interface  
-
-Each module is implemented independently for controlled bring-up and verification.
-
----
-
-## Hardware
-
-<p align="center">
-  <img src="./docs/images/front.png" width="85%">
-</p>
-
----
-
-### Bottom Layer
-
-<p align="center">
-  <img src="./docs/images/back.png" width="85%">
-</p>
-
----
-
-### USB-C & Power Section
-
-<p align="center">
-  <img src="./docs/images/usb2.png" width="85%">
-</p>
 
 ---
 
 ## Design Notes
 
 - Synchronized multi-ADC sampling  
-- Dedicated analog and digital domains  
-- High-speed routing considerations (USB HS, SDRAM)  
-- Modular validation strategy  
+- Analog / digital domain separation  
+- High-speed routing (USB HS, SDRAM)  
+- Incremental validation strategy  
 
 ---
 
