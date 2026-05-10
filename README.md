@@ -16,7 +16,7 @@ High-resolution data acquisition system built around STM32H7, designed for preci
 - **3 × ADS1278 ADCs**
 - **25.6 kSPS per channel**
 - **STM32H7 MCU**
-- **External SDRAM**
+- **32MB External SDRAM**
 - **USB 2.0 High-Speed (USB-C)**
 
 ---
