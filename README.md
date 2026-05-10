@@ -76,4 +76,4 @@ Hardware design and firmware validation in progress.
 
 ## License
 
-MIT
+CC BY-NC-ND 4.0
