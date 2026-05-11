@@ -76,4 +76,5 @@ Hardware design and firmware validation in progress.
 
 ## License
 
-MIT
+© 2026 OCP Maintenance solutions S.A. All rights reserved.
+Confidential and proprietary.
