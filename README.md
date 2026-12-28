@@ -3,7 +3,7 @@
 
 
 
-# 24-Channel 24-Bit Vibration DAQ
+# 24-Channel 24-Bit Vibration DAQ Designed in EasyEDA Pro
 
 High-resolution data acquisition system built around STM32H7, designed for precision vibration sensing.
 
